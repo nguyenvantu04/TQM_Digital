@@ -10,46 +10,17 @@ constraintlayout = "2.2.1"
 navigationFragment = "2.9.6"
 navigationUi = "2.9.6"
 
-# === 🌟 CÁC PHIÊN BẢN ĐÃ BỔ SUNG ĐỂ KHẮC PHỤC LỖI 🌟 ===
-glide = "4.16.0"                       # Bổ sung phiên bản cho Glide
-jbcrypt = "0.4"                         # Bổ sung phiên bản cho Jbcrypt
-lifecycleViewmodelKtx = "2.8.2"         # Bổ sung phiên bản cho Lifecycle
-mpandroidchart = "v3.1.0"               # Bổ sung phiên bản cho MPAndroidChart (v3.1.0)
-multiSlidingUpPanel = "1.0.1"           # Bổ sung phiên bản cho Multi Sliding Up Panel
-pagingRuntime = "3.2.1"                 # Bổ sung phiên bản cho Paging Runtime
-lombokVersion = "1.18.30"               # Bổ sung phiên bản cho Lombok
-readAbleBottomBar = "1.0.1"             # Bổ sung phiên bản cho Readable Bottom Bar
-roomRuntime = "2.6.1"                   # Bổ sung phiên bản cho Room
-transitionbutton = "1.0.0"              # Bổ sung phiên bản cho Transition Button
-legacySupportV4 = "1.0.0"               # Bổ sung phiên bản cho Legacy Support V4
-# =======================================================
-
 [libraries]
-compiler = { module = "com.github.bumptech.glide:compiler", version.ref = "glide" }
-glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
-jbcrypt = { module = "org.mindrot:jbcrypt", version.ref = "jbcrypt" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
 appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
-lifecycle-livedata-ktx = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "lifecycleViewmodelKtx" }
-lifecycle-common-java8 = { module = "androidx.lifecycle:lifecycle-common-java8", version.ref = "lifecycleViewmodelKtx" }
-lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
 constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
-mpandroidchart = { module = "com.github.PhilJay:MPAndroidChart", version.ref = "mpandroidchart" }
-multi-sliding-up-panel = { module = "com.github.realgearinc:multi-sliding-up-panel", version.ref = "multiSlidingUpPanel" }
-paging-runtime = { module = "androidx.paging:paging-runtime", version.ref = "pagingRuntime" }
-projectlombok-lombok = { module = "org.projectlombok:lombok", version.ref = "lombokVersion" }
-reable-bottom-bar = { module = "com.github.realgearinc:readable-bottom-bar", version.ref = "readAbleBottomBar" }
-room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomRuntime" }
-room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }
-transitionbutton = { module = "com.github.roynx98:transition-button-android", version.ref = "transitionbutton" }
 navigation-fragment = { group = "androidx.navigation", name = "navigation-fragment", version.ref = "navigationFragment" }
 navigation-ui = { group = "androidx.navigation", name = "navigation-ui", version.ref = "navigationUi" }
-legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupportV4" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-android-library = { id = "com.android.library", version.ref = "agp" }
+

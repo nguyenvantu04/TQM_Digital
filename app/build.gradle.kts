@@ -34,39 +34,16 @@ android {
 }
 
 dependencies {
-
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
     implementation(libs.constraintlayout)
+    implementation(libs.navigation.fragment)
+    implementation(libs.navigation.ui)
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
-    implementation(libs.multi.sliding.up.panel)
-    implementation(libs.reable.bottom.bar)
+    // Thêm dòng này nếu chưa có
+    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
 
-    implementation(libs.lifecycle.viewmodel.ktx)
-    implementation(libs.lifecycle.livedata.ktx)
-
-    implementation(libs.room.runtime)
-    annotationProcessor(libs.room.compiler)
-
-    implementation(libs.glide)
-    annotationProcessor(libs.compiler)
-
-    compileOnly(libs.projectlombok.lombok)
-    annotationProcessor(libs.projectlombok.lombok)
-
-    implementation(libs.paging.runtime)
-
-    implementation (libs.jbcrypt)
-
-    implementation(libs.mpandroidchart)
-    implementation(libs.navigation.fragment)
-    implementation(libs.navigation.ui)
-    implementation(libs.legacy.support.v4)
-
-    implementation("com.google.firebase:firebase-auth:22.3.0")
-    implementation("com.google.android.gms:play-services-auth:20.7.0")
-    implementation("jp.wasabeef:richeditor-android:2.0.0")
 }
