@@ -176,7 +176,7 @@ public abstract class DatabaseHandler extends RoomDatabase {
                         .isMale(true)
                         .passwordHash(EncryptionUtil.hashPassword("minhhb123"))
                         .city("Nam Định")
-                        .role("admin")
+                        .role("user")
                         .build());
 
                 db.getUserDao().insert(User.builder()
@@ -188,7 +188,7 @@ public abstract class DatabaseHandler extends RoomDatabase {
                         .isMale(true)
                         .passwordHash(EncryptionUtil.hashPassword("vsung2608"))
                         .city("Thuận Thành - Bắc Ninh")
-                        .role("admin")
+                        .role("user")
                         .build());
 
                 // tao du lieu cho bang bai viet

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663098405978",
+    "project_id": "tqm-bf3bc",
+    "storage_bucket": "tqm-bf3bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663098405978:android:80951cbfbe5bc1993f1463",
+        "android_client_info": {
+          "package_name": "com.example.tqm_digital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdledAxXJH07rxKzbX77MH5um96ziV1D8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

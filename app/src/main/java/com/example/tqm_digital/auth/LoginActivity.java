@@ -65,7 +65,7 @@ public class LoginActivity extends AppCompatActivity {
                     runOnUiThread(() -> {
                         saveLoginInfo(user);
                         Toast.makeText(LoginActivity.this, user.getFullName() + " đăng nhập thành công!", Toast.LENGTH_SHORT).show();
-                        if (user.getRole().equals("ADMIN")) startActivity(new Intent(LoginActivity.this, AdminActivity.class));
+                        if (user.getRole().equalsIgnoreCase("admin")) startActivity(new Intent(LoginActivity.this, AdminActivity.class));
                         else startActivity(new Intent(LoginActivity.this, MainActivity.class));
                         finish();
                     });

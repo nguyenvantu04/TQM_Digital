@@ -7,25 +7,25 @@
 
     <fragment
         android:id="@+id/nav_report"
-        android:name="com.example.newspaper.admin.fragments.ReportFragment"
+        android:name="com.example.tqm_digital.admin.fragments.ReportFragment"
         android:label="@string/menu_report"
         tools:layout="@layout/fragment_report" />
 
     <fragment
         android:id="@+id/nav_managerUser"
-        android:name="com.example.newspaper.admin.fragments.UserManagerFragment"
+        android:name="com.example.tqm_digital.admin.fragments.UserManagerFragment"
         android:label="@string/menu_userManger"
         tools:layout="@layout/fragment_manager_article" />
 
     <fragment
         android:id="@+id/nav_manageArticle"
-        android:name="com.example.newspaper.admin.fragments.ArticleManagerFragment"
+        android:name="com.example.tqm_digital.admin.fragments.ArticleManagerFragment"
         android:label="@string/menu_articleManager"
         tools:layout="@layout/fragment_manager_user" />
 
     <fragment
         android:id="@+id/nav_manageCategory"
-        android:name="com.example.newspaper.admin.fragments.CategoryManagerFragment"
+        android:name="com.example.tqm_digital.admin.fragments.CategoryManagerFragment"
         android:label="@string/menu_categoryManager"
         tools:layout="@layout/fragment_manager_article" />
 </navigation>
