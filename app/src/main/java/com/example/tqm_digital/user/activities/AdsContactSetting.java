@@ -9,7 +9,9 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.tqm_digital.R;
 
-public class AdsContactSetting extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class AdsContactSetting extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);

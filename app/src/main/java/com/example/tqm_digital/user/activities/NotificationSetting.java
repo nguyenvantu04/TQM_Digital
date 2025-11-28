@@ -9,7 +9,9 @@ import androidx.appcompat.widget.SwitchCompat;
 
 import com.example.tqm_digital.R;
 
-public class NotificationSetting extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class NotificationSetting extends BaseActivity {
 
     private static final String PREF_NAME = "AppSettings";
     private static final String KEY_NOTIFICATIONS_ENABLED = "notifications_enabled";

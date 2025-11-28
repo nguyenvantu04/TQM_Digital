@@ -7,7 +7,9 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.tqm_digital.R;
 
-public class FeedbackSetting extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class FeedbackSetting extends BaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);

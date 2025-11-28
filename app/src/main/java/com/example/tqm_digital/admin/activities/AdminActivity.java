@@ -23,7 +23,9 @@ import com.example.tqm_digital.user.activities.MainActivity;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.navigation.NavigationView;
 
-public class AdminActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class AdminActivity extends BaseActivity {
 
     private AppBarConfiguration mAppBarConfiguration;
     private ActivityAdminBinding binding;

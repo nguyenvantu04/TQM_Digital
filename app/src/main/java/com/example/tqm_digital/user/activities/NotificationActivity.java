@@ -13,7 +13,9 @@ import com.example.tqm_digital.R;
 import com.example.tqm_digital.user.adapters.NotificationRecycleViewAdapter;
 import com.example.tqm_digital.user.view_models.NotificationViewModel;
 
-public class NotificationActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class NotificationActivity extends BaseActivity {
     private NotificationViewModel viewModel;
     RecyclerView recyclerView;
 

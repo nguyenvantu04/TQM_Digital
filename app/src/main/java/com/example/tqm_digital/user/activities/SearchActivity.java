@@ -31,7 +31,9 @@ import com.google.android.material.button.MaterialButton;
 import java.time.LocalDate;
 import java.util.List;
 
-public class SearchActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class SearchActivity extends BaseActivity {
     SearchViewModel viewModel;
     SearchHistoryRepository repository;
     private List<String> trends;

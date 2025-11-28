@@ -31,7 +31,9 @@ import java.util.Calendar;
 import java.util.Date;
 import java.util.Locale;
 
-public class UpdateInforActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class UpdateInforActivity extends BaseActivity {
 
     private static final int PICK_IMAGE_REQUEST = 1;
 
@@ -206,10 +208,10 @@ public class UpdateInforActivity extends AppCompatActivity {
         currentUser.setCity(etAddress.getText().toString().trim());
         currentUser.setUpdatedAt(Date.from(Instant.now()));
 
-//        if (selectedImageUri != null) {
-//            String imagePath = ImageUtils.saveImageToInternalStorage(this, selectedImageUri);
-//            updatedUser.setAvatarUri(imagePath);
-//        }
+        if (selectedImageUri != null) {
+            String imagePath = com.example.tqm_digital.common.utils.ImageUtils.saveImageToInternalStorage(this, selectedImageUri);
+            currentUser.setAvatarUrl(imagePath);
+        }
 
         userRepository.updateUser(currentUser, new UserRepository.UpdateCallback() {
             @Override

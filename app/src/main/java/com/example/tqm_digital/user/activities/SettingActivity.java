@@ -21,7 +21,9 @@ import com.example.tqm_digital.R;
 import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.google.android.material.button.MaterialButton;
 
-public class SettingActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class SettingActivity extends BaseActivity {
 
     private SharedPreferences prefs;
     private TextView textSizeStatus;
@@ -58,10 +60,10 @@ public class SettingActivity extends AppCompatActivity {
             BottomSheetDialog dialog = new BottomSheetDialog(SettingActivity.this);
             dialog.setContentView(view);
 
-            TextView off = findViewById(R.id.option_off);
-            TextView on = findViewById(R.id.option_on);
-            TextView system = findViewById(R.id.option_system);
-            TextView cancel = findViewById(R.id.cancel_button);
+            TextView off = view.findViewById(R.id.option_off);
+            TextView on = view.findViewById(R.id.option_on);
+            TextView system = view.findViewById(R.id.option_system);
+            TextView cancel = view.findViewById(R.id.cancel_button);
 
             View.OnClickListener listener = v1 -> {
                 int mode;
@@ -102,10 +104,10 @@ public class SettingActivity extends AppCompatActivity {
             BottomSheetDialog dialog = new BottomSheetDialog(SettingActivity.this);
             dialog.setContentView(view);
 
-            TextView normal = findViewById(R.id.option_normal);
-            TextView large = findViewById(R.id.option_large);
-            TextView extraLarge = findViewById(R.id.option_extra_large);
-            TextView cancel = findViewById(R.id.btn_cancel);
+            TextView normal = view.findViewById(R.id.option_normal);
+            TextView large = view.findViewById(R.id.option_large);
+            TextView extraLarge = view.findViewById(R.id.option_extra_large);
+            TextView cancel = view.findViewById(R.id.btn_cancel);
 
             View.OnClickListener listener = v1 -> {
                 float scale;

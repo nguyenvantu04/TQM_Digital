@@ -54,7 +54,9 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-public class ArticleDetailActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class ArticleDetailActivity extends BaseActivity {
     private int id;
     private CommentRecycleVIewAdapter adapter, adapterMenu;
     private UserViewModel userViewModel;

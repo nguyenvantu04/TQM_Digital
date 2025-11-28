@@ -18,7 +18,9 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-public class NewsPointActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class NewsPointActivity extends BaseActivity {
     private ArticleViewModel articleViewModel;
     private TextView title, childTitle;
     private RecyclerView recyclerView;

@@ -20,7 +20,9 @@ import com.example.tqm_digital.user.view_models.SavedArticleViewModel;
 import java.util.ArrayList;
 import java.util.List;
 
-public class HistoryActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class HistoryActivity extends BaseActivity {
     private SavedArticleViewModel savedArticleViewModel;
     private ReadHistoryViewModel readHistoryViewModel;
     private ArticleViewModel articleViewModel;

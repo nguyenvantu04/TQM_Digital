@@ -19,7 +19,9 @@ import com.example.tqm_digital.user.view_models.ArticleViewModel;
 import java.util.ArrayList;
 import java.util.List;
 
-public class SearchArticleActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class SearchArticleActivity extends BaseActivity {
     ArticleViewModel viewModel;
     TextView textKeyword;
     RecyclerView recyclerView;

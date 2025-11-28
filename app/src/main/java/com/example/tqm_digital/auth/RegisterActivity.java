@@ -16,7 +16,9 @@ import com.example.tqm_digital.common.database.repositories.UserRepository;
 import com.example.tqm_digital.common.models.User;
 import com.example.tqm_digital.common.utils.EncryptionUtil;
 
-public class RegisterActivity extends AppCompatActivity {
+import com.example.tqm_digital.common.activities.BaseActivity;
+
+public class RegisterActivity extends BaseActivity {
 
     private EditText edName, etEmail, etPassword;
     private Button btnRegister;

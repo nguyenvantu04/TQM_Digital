@@ -88,6 +88,10 @@ public class FragmentUtil extends Fragment {
             intent.putExtra("type", "history");
             startActivity(intent);
         });
+
+        view.findViewById(R.id.text_edit).setOnClickListener(v -> {
+            android.widget.Toast.makeText(requireContext(), "Tính năng chỉnh sửa tiện ích đang được phát triển", android.widget.Toast.LENGTH_SHORT).show();
+        });
     }
 
     public void navigate(View parentView, int viewId, Class<?> targetActivity) {
