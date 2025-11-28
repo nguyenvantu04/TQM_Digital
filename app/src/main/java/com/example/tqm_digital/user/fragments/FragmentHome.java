@@ -82,8 +82,7 @@ public class FragmentHome extends Fragment {
 
             articleViewModel = new ViewModelProvider(requireActivity()).get(ArticleViewModel.class);
 
-            articleViewModel.loadArticles(10, 0);
-            articleViewModel.getArticles().observe(getViewLifecycleOwner(), articles -> {
+            articleViewModel.getArticles(10, 0).observe(getViewLifecycleOwner(), articles -> {
                 List<ArticleViewItem> items = new ArrayList<>();
                 articles.forEach(a -> items.add(new ArticleViewItem(a, ArticleViewItem.TypeDisplay.MAIN)));
                 adapter.setArticles(items);

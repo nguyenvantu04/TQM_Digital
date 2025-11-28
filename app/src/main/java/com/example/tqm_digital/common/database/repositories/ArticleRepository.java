@@ -67,7 +67,7 @@ public class ArticleRepository {
         });
     }
 
-    public List<ArticleWithCategory> getPagedArticles(int limit, int offset) {
+    public LiveData<List<ArticleWithCategory>> getPagedArticles(int limit, int offset) {
         return articleDao.getArticlesPaged(limit, offset);
     }
 

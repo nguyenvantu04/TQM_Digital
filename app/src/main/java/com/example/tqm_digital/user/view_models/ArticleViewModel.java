@@ -15,7 +15,7 @@ import java.util.concurrent.Executors;
 
 public class ArticleViewModel extends AndroidViewModel {
     private final ArticleRepository repository;
-    private final MutableLiveData<List<ArticleWithCategory>> articles = new MutableLiveData<>();
+
     private final MutableLiveData<List<ArticleWithCategory>> searchArticles = new MutableLiveData<>();
     private final MutableLiveData<List<ArticleWithCategory>> categoryArticles = new MutableLiveData<>();
     private final MutableLiveData<List<ArticleWithCategory>> savedOrHistoryArticles = new MutableLiveData<>();
@@ -28,8 +28,8 @@ public class ArticleViewModel extends AndroidViewModel {
         this.repository = new ArticleRepository(application);
     }
 
-    public LiveData<List<ArticleWithCategory>> getArticles() {
-        return articles;
+    public LiveData<List<ArticleWithCategory>> getArticles(int limit, int offset) {
+        return repository.getPagedArticles(limit, offset);
     }
 
     public MutableLiveData<List<ArticleWithCategory>> getSearchArticles() {
@@ -55,12 +55,7 @@ public class ArticleViewModel extends AndroidViewModel {
         return newestArticle;
     }
 
-    public void loadArticles(int limit, int offset) {
-        Executors.newSingleThreadExecutor().execute(() -> {
-            List<ArticleWithCategory> data = repository.getPagedArticles(limit, offset);
-            articles.postValue(data);
-        });
-    }
+
 
     public void upViewCount(int id) {
         Executors.newSingleThreadExecutor().execute(() -> {

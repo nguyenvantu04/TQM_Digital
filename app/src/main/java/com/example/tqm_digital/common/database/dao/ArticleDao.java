@@ -29,7 +29,7 @@ public interface ArticleDao {
     void deleteAlls();
 
     @Query("SELECT * FROM article_table ORDER BY publishedAt DESC LIMIT :limit OFFSET :offset")
-    List<ArticleWithCategory> getArticlesPaged(int limit, int offset);
+    LiveData<List<ArticleWithCategory>> getArticlesPaged(int limit, int offset);
 
     @Query("SELECT * FROM article_table WHERE id IN (:articleIds)")
     List<ArticleWithCategory> getArticlesByIds(List<Integer> articleIds);
