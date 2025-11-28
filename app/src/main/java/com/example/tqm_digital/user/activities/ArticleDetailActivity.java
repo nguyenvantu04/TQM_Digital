@@ -95,26 +95,41 @@ public class ArticleDetailActivity extends AppCompatActivity {
         viewModel.loadArticle(id);
         viewModel.getArticle().observe(this, article -> {
             if (article != null) {
-                Glide.with(this)
-                        .load(article.getArticle().getThumbnailUrl())
-                        .into(thumbnail);
-
-                title.setText(article.getArticle().getTitle());
-                category.setText(article.getCategory().getName());
-                summary.setText(article.getArticle().getSummary());
-                content.setText(Html.fromHtml(article.getArticle().getContent(), Html.FROM_HTML_MODE_COMPACT));
-                DateTimeFormatterUtil formater = new DateTimeFormatterUtil();
-                publishedAt.setText(formater.format(article.getArticle().getPublishedAt()));
-
-                loadRelatedArticle(article.getArticle().getCategoryId());
-
-                userViewModel.getUserById(article.getArticle().getUserId()).observe(this, user -> {
-                    authorName.setText(user.getFullName());
+                if (article.getArticle() != null) {
                     Glide.with(this)
-                            .load(user.avatarUrl)
-                            .apply(RequestOptions.circleCropTransform())
-                            .into(authorAvatar);
-                });
+                            .load(article.getArticle().getThumbnailUrl())
+                            .into(thumbnail);
+
+                    title.setText(article.getArticle().getTitle());
+                    summary.setText(article.getArticle().getSummary());
+                    content.setText(Html.fromHtml(article.getArticle().getContent(), Html.FROM_HTML_MODE_COMPACT));
+                    DateTimeFormatterUtil formater = new DateTimeFormatterUtil();
+                    publishedAt.setText(formater.format(article.getArticle().getPublishedAt()));
+
+                    if (article.getCategory() != null) {
+                        category.setText(article.getCategory().getName());
+                        loadRelatedArticle(article.getArticle().getCategoryId());
+                    } else {
+                        category.setText("Tin tức");
+                        loadRelatedArticle(1); // Default to some category or handle gracefully
+                    }
+
+                    userViewModel.getUserById(article.getArticle().getUserId()).observe(this, user -> {
+                        if (user != null) {
+                            authorName.setText(user.getFullName());
+                            Glide.with(this)
+                                    .load(user.avatarUrl)
+                                    .apply(RequestOptions.circleCropTransform())
+                                    .into(authorAvatar);
+                        }
+                    });
+                } else {
+                    Toast.makeText(this, "Dữ liệu bài viết bị lỗi", LENGTH_SHORT).show();
+                    finish();
+                }
+            } else {
+                Toast.makeText(this, "Không tìm thấy bài viết", LENGTH_SHORT).show();
+                finish();
             }
         });
 
