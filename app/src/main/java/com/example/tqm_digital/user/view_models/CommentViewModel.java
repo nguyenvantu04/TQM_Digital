@@ -15,28 +15,22 @@ import java.util.List;
 
 public class CommentViewModel extends AndroidViewModel {
     private CommentRepository repository;
-    private final MutableLiveData<List<CommentWithUser>> comments = new MutableLiveData<>();
 
-    private final MutableLiveData<List<CommentWithUser>> allComments = new MutableLiveData<>();
-    private final MutableLiveData<Integer> count = new MutableLiveData<>();
     public CommentViewModel(@NonNull Application application) {
         super(application);
         repository = new CommentRepository(application);
     }
 
     public LiveData<List<CommentWithUser>> getComment(int articleId) {
-        repository.getComments(articleId).observeForever(comments::setValue);
-        return comments;
+        return repository.getComments(articleId);
     }
 
     public LiveData<List<CommentWithUser>> getAllComment(int articleId) {
-        repository.getAllComments(articleId).observeForever(allComments::setValue);
-        return allComments;
+        return repository.getAllComments(articleId);
     }
 
     public LiveData<Integer> count(int articleId){
-        repository.countComment(articleId).observeForever(count::setValue);
-        return count;
+        return repository.countComment(articleId);
     }
 
     public void insert(Comment comment){

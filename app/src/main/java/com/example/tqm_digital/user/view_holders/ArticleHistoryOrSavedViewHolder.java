@@ -36,5 +36,11 @@ public class ArticleHistoryOrSavedViewHolder extends BaseViewHolder<ArticleViewI
                 .load(item.getArticle().article.getThumbnailUrl())
                 .transform(new CenterCrop(), new RoundedCorners(15))
                 .into(thumbnail);
+
+        itemView.setOnClickListener(v -> {
+            android.content.Intent intent = new android.content.Intent(itemView.getContext(), com.example.tqm_digital.user.activities.ArticleDetailActivity.class);
+            intent.putExtra("articleId", item.getArticle().article.getId());
+            itemView.getContext().startActivity(intent);
+        });
     }
 }

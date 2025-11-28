@@ -182,6 +182,7 @@ public class ArticleDetailActivity extends AppCompatActivity {
                             .build());
 
                     commentText.setText("");
+                    Toast.makeText(this, "Đã gửi bình luận", LENGTH_SHORT).show();
                 }
             });
 
@@ -198,6 +199,7 @@ public class ArticleDetailActivity extends AppCompatActivity {
                                 .build());
 
                         commentText.setText("");
+                        Toast.makeText(this, "Đã gửi bình luận", LENGTH_SHORT).show();
                     }
                     return true;
                 }
